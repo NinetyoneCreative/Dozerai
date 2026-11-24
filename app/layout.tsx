@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { gotham, shareTechMono } from "./fonts";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -48,6 +49,13 @@ export default function RootLayout({
         <SiteFooter />
         <Analytics />
         <AttributionCapture />
+        {/* HubSpot tracking code, site-wide. Loads after hydration; also powers
+            HubSpot's automatic UTM/gclid capture on the forms. */}
+        <Script
+          id="hs-script-loader"
+          strategy="afterInteractive"
+          src="https://js-na2.hs-scripts.com/48464019.js"
+        />
       </body>
     </html>
   );
