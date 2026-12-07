@@ -24,6 +24,7 @@ type Props = Record<string, string | number | boolean | undefined>;
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
+    fbq?: (...args: unknown[]) => void;
     plausible?: (event: string, opts?: { props?: Props }) => void;
     dataLayer?: unknown[];
   }
@@ -35,6 +36,15 @@ export function track(event: AnalyticsEvent, props: Props = {}): void {
   // GA4
   if (typeof window.gtag === "function") {
     window.gtag("event", event, props);
+  }
+  // Meta Pixel: a completed lead form (demo or contact) is a Meta "Lead".
+  if (
+    (event === "demo_form_submit" || event === "contact_form_submit") &&
+    typeof window.fbq === "function"
+  ) {
+    window.fbq("track", "Lead", {
+      content_name: event === "demo_form_submit" ? "Demo request" : "Contact form",
+    });
   }
   // Plausible
   if (typeof window.plausible === "function") {
