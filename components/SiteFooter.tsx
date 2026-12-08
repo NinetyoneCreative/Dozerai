@@ -55,6 +55,15 @@ export function SiteFooter() {
                 </li>
               ))}
             </ul>
+
+            {/* AICPA SOC 2 compliance seal */}
+            <SafeImage
+              src="/aicpa-soc2.png"
+              alt="AICPA SOC 2 compliant, SOC for Service Organizations"
+              width={176}
+              height={176}
+              className="mt-8 h-44 w-44"
+            />
           </div>
 
           {/* Product nav */}
