@@ -56,14 +56,22 @@ export function SiteFooter() {
               ))}
             </ul>
 
-            {/* AICPA SOC 2 compliance seal */}
-            <SafeImage
-              src="/aicpa-soc2.png"
-              alt="AICPA SOC 2 compliant, SOC for Service Organizations"
-              width={176}
-              height={176}
-              className="mt-8 h-44 w-44"
-            />
+            {/* AICPA SOC 2 compliance seal, links to the trust center */}
+            <a
+              href="https://trust.dozer.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Dozer AI Trust Center, AICPA SOC 2"
+              className="mt-8 inline-block transition-opacity hover:opacity-80"
+            >
+              <SafeImage
+                src="/aicpa-soc2.png"
+                alt="AICPA SOC 2 compliant, SOC for Service Organizations"
+                width={176}
+                height={176}
+                className="h-14 w-14"
+              />
+            </a>
           </div>
 
           {/* Product nav */}
