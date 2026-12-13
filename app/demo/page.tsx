@@ -39,7 +39,7 @@ const HERO_SUBHEAD =
 const WHAT_HAPPENS = [
   "A 15-minute call, no obligation. We'll assess fit and show live footage.",
   "We walk through detection, in-cab alerts, and the dashboard on a real machine.",
-  "You leave with the Dozer Pilot offer: one machine, 45 days, $2,500, credited toward your purchase if you keep it.",
+  "You leave with the Dozer Pilot offer: one machine, 45 days, a small fee, credited toward your purchase if you keep it.",
 ];
 
 function faqJsonLd() {
@@ -148,11 +148,11 @@ export default function DemoPage() {
         <div className="mx-auto max-w-container px-5 sm:px-8">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-dozer-yellow">The Dozer Pilot</p>
           <h2 id="offer-heading" className="mt-4 max-w-3xl text-3xl font-bold text-white sm:text-4xl">
-            One machine. 45 days. $2,500. Keep it or walk away.
+            One machine. 45 days. A small fee. Keep it or walk away.
           </h2>
           <p className="mt-4 max-w-2xl text-lg text-dozer-white/80">
             Put Dozer AI on one of your machines and see real footage from your own jobsite. If you keep it, the
-            $2,500 goes toward your purchase. If you don&apos;t, you step away. No strings attached.
+            small fee goes toward your purchase. If you don&apos;t, you step away. No strings attached.
           </p>
 
           <div className="mt-10 rounded-md border border-white/10 bg-white/5 p-6 sm:p-8">
