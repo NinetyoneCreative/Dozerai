@@ -2,7 +2,7 @@
  * Content for the /demo conversion page. Kept here so copy is easy to edit and
  * the page stays a thin layout. Copy rules: no em or en dashes, brand is
  * "Dozer AI", no coverage numbers, no scarcity, no pilot price (the pilot is
- * described as "a small fee"), and lists of three or more are bullets.
+ * described as "a small investment"), and lists of three or more are bullets.
  */
 
 /** Module 1: credibility strip. */
@@ -57,7 +57,7 @@ export const OFFER_CARDS = [
     desc: "Long enough to capture real safety events, not a staged demo.",
   },
   {
-    title: "A small fee, credited toward purchase.",
+    title: "A small investment, credited toward purchase.",
     desc: "One fee. No long-term contract.",
   },
   {
@@ -86,7 +86,7 @@ export const TIMELINE = [
   {
     day: "Day 45",
     title: "Your call",
-    desc: "Keep it with the small fee credited, or walk away.",
+    desc: "Keep it with the small investment credited, or walk away.",
   },
 ];
 
@@ -109,7 +109,7 @@ export interface FaqItem {
 export const FAQ: FaqItem[] = [
   {
     q: "What does the pilot cost?",
-    a: "A small fee for one machine for 45 days. If you keep Dozer AI after the pilot, the fee goes toward your purchase.",
+    a: "A small investment for one machine for 45 days. If you keep Dozer AI after the pilot, the investment goes toward your purchase.",
   },
   {
     q: "What happens after 45 days?",

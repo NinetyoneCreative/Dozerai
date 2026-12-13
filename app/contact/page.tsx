@@ -20,7 +20,7 @@ const REASONS = [
   },
   {
     title: "Get pricing",
-    body: "Ask about the Dozer Pilot Program, one machine, 45 days, a small fee.",
+    body: "Ask about the Dozer Pilot Program, one machine, 45 days, a small investment.",
   },
   {
     title: "Partnerships & press",

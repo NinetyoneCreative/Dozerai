@@ -4,7 +4,7 @@ import { CtaLink } from "@/components/CtaLink";
 /**
  * The "Dozer Pilot Program" offer, a low-commitment founding-member pilot that
  * replaces the old per-unit pricing framing. Lives at #pricing (linked from
- * CTAs across the site). Three pillars: 45-day pilot, one-time small fee,
+ * CTAs across the site). Three pillars: 45-day pilot, one-time small investment,
  * one machine.
  */
 const OFFER = [
@@ -13,8 +13,8 @@ const OFFER = [
     desc: "A full six weeks on your equipment, on your jobsite, long enough to capture real safety events, not a staged demo.",
   },
   {
-    title: "One-time, small fee",
-    desc: "A single small fee to get started. No long-term contract and no per-month surprise.",
+    title: "One-time, small investment",
+    desc: "A single small investment to get started. No long-term contract and no per-month surprise.",
   },
   {
     title: "One machine",
@@ -72,7 +72,7 @@ export function PricingBlock() {
             ))}
           </ul>
           <p className="mt-6 border-t border-medium-grey/30 pt-5 text-sm text-dark-grey">
-            One machine, 45 days, real footage, for a small fee. Founding-member
+            One machine, 45 days, real footage, for a small investment. Founding-member
             spots are limited.
           </p>
         </div>
